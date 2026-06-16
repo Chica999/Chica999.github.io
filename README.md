@@ -37,7 +37,7 @@ As a beginner developer, I built this website to:
 
 ## 📁 Project Structure
 
-```
+````
 chica999-portfolio/
 ├── index.html          # Main HTML file
 ├── server.js           # Express server
